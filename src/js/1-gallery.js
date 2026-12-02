@@ -1,5 +1,4 @@
-import SimpleLightbox from 'simpleLightbox';
-import 'simplelightbox/dist/simple-lightbox.min.css';
+
 
 
 const images = [
