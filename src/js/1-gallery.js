@@ -1,5 +1,5 @@
-
-
+import GLightbox from 'glightbox';
+import 'glightbox/dist/css/glightbox.min.css';
 
 const images = [
   {
@@ -25,9 +25,10 @@ const images = [
   },
   {
     preview:
-      'https://cdn.pixabay.com/photo/2016/11/18/16/19/flowers-1835619__340.jpg',
-    original:
       'https://cdn.pixabay.com/photo/2016/11/18/16/19/flowers-1835619_1280.jpg',
+    original:
+      'https://cdn.pixabay.com/photo/2016/11/18/16/19/flowers-1835619__340.jpg',
+
     description: 'Flower Blooms',
   },
   {
@@ -67,7 +68,14 @@ const images = [
   },
 ];
 
-const gallery = document.querySelector('.gallery');
+const lightbox = GLightbox({
+  selector: '.gallery-items a',
+  touchNavigation: true,
+  loop: true,
+  autoplayVideos: true,
+});
+
+/*const gallery = document.querySelector('.gallery');
 const galleryMarkup = images
   .map(
     ({ preview, original, description }) => `
@@ -80,6 +88,4 @@ const galleryMarkup = images
   )
   .join('');
 
-gallery.innerHTML = galleryMarkup;
-
-
+gallery.innerHTML = galleryMarkup;*/
