@@ -69,18 +69,18 @@ const images = [
 ];
 
 const lightbox = GLightbox({
-  selector: '.gallery-items a',
+  selector: '.gallery a',
   touchNavigation: true,
   loop: true,
   autoplayVideos: true,
 });
 
-/*const gallery = document.querySelector('.gallery');
+const gallery = document.querySelector('.gallery');
 const galleryMarkup = images
   .map(
     ({ preview, original, description }) => `
     <li class="gallery-item">
-        <a class="gallery-link" href="${original}">
+        <a class="gallery-link" href="${original}" data-description="${description}">
             <img class="gallery-image" src="${preview} alt="${description}" />
         </a>
     </li>
@@ -88,4 +88,5 @@ const galleryMarkup = images
   )
   .join('');
 
-gallery.innerHTML = galleryMarkup;*/
+gallery.innerHTML = galleryMarkup;
+console.log(gallery.innerHTML);

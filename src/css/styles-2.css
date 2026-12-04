@@ -8,3 +8,45 @@ body {
     margin: 0;
     font-family: system-ui, sans-serif;
 }
+
+.feedback-form {
+        display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+padding: 24px;
+width: 408px;
+height: 296px;
+background: #fff;
+}
+
+.form-lable {
+   font-family: "Montserrat", sans-serif;
+   font-weight: 400;
+font-size: 16px;
+line-height: 1.5;
+letter-spacing: 0.04em;
+color: #2e2f42;
+}
+
+.submitbtn {
+    padding: 0;
+    border: none;
+    background: none;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+border-radius: 8px;
+padding-block: 8px;
+padding-inline: 16px;
+width: 95px;
+height: 40px;
+background: #4e75ff;
+font-weight: 500;
+font-size: 16px;
+
+line-height: 1.5;
+letter-spacing: 0.04em;
+color: #fff;
+}
