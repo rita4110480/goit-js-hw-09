@@ -2,7 +2,7 @@ const form = document.querySelector('.feedback-form');
 
 console.log(form);
 
-const formState = {
+const formData = {
     email: "",
     message: "",
 };
@@ -13,8 +13,8 @@ if (saveData) {
     formState.email = parsData.email;
     formState.message = parsData.message;
 
-    form.elements.email.value = formState.email;
-     form.elements.message.value = formState.message;
+    form.elements.email.value = formData.email;
+     form.elements.message.value = formData.message;
 }
 
 form.addEventListener('input', (event) => {
@@ -36,8 +36,8 @@ form.addEventListener('submit', (event) => {
 
         localStorage.removeItem('feedback-form-state');
 
-        formState.email === '';
-        formState.message === '';
+        formData.email === '';
+        formData.message === '';
     
         form.reset();
     }
